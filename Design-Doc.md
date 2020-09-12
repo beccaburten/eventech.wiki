@@ -2,31 +2,32 @@
 Evenbriter, an Eventbrite clone, is an event management and ticketing application that allows users to browse, create, bookmark, register for, and promote local events.
 
 
-## 1. Hosting on Heroku ### Day 1 - 9/21/20
+## 1. Hosting on Heroku
+Day 1 - 9/21/20
 
 ## 2. User Authentication
-### Days 2-4 - 9/24/20
+Days 2-4 - 9/24/20
 * Users can sign up for a new account, or sign in/out using an existing account
 * Users can use a demo login to try the site
 * Users can't access certain features before logging in or signing up
 
 ## 3. Event Creation
-### Days 2-4 - 9/24/20
+Days 2-4 - 9/24/20
 * Users can create/edit/delete their own events
 * Users can view other's events
 
 ## 4. Event Registration 
-### Days 5-8 - 9/28/20
+Days 5-8 - 9/28/20
 * Users can save other's events, and see their bookmarked index
 * Users can RSVP / purchase tickets for events, and see their upcoming RSVPs
 
 ## 5. Event Filtering
-### Days 7-9 - 10/01/20
+Days 7-9 - 10/01/20
 * Users can filter events by Category 
 * Users can assign categories to their events
 
 ## 7. Production README (0.5 Day)
-### Day 7-10 - 10/02/20
+Day 7-10 - 10/02/20
 
 
 ## Bonus: Google Maps API Integration (TBD)
