@@ -18,7 +18,7 @@
 |-------------------|----------|------------------------|-------|
 | id                | integer  | not null, primary key  | Y     |
 | title             | string   | not null, unique: true | Y     |
-| category          | string   | not null               | Y     |
+| category_id       | integer  | not null               | Y     |
 | location          | string   | not null               | N     |
 | date              | datetime | not null               | N     |
 | starttime         | datetime | not null               | N     |
@@ -36,9 +36,9 @@
 | user_id     | integer  | not null              | Y     |
 | event_id    | integer  | not null              | Y     |
 
-### Bookmarks
+### Categories
 | column name | datatype | constraints           | index |
 |-------------|----------|-----------------------|-------|
 | id          | integer  | not null, primary key | Y     |
-| user_id     | integer  | not null              | Y     |
+| category    | string   | not null              | Y     |
 | event_id    | integer  | not null              | Y     |
