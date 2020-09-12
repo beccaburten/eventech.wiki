@@ -12,3 +12,18 @@
 | company         | string    | optional                   | N     |
 | github          | string    | optional                   | N     |
 | location        | string    | optional                   | N     |
+
+### Events
+| column name       | datatype | constraints            | index |
+|-------------------|----------|------------------------|-------|
+| id                | integer  | not null, primary key  | Y     |
+| title             | string   | not null, unique: true | Y     |
+| location          | string   | not null               | N     |
+| date              | datetime | not null               | N     |
+| starttime         | datetime | not null               | N     |
+| endtime           | datetime | not null               | N     |
+| promo_pic         | string   | optional               | N     |
+| organization      | string   | optional               | N     |
+| organizer_id      | integer  | not null               | Y     |
+| registration_type | string   | not null               | N     |
+| attendee_id       | string   | not null               | Y     |
