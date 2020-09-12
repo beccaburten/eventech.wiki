@@ -26,7 +26,7 @@ Days 7-9 - 10/01/20
 * Users can filter events by Category 
 * Users can assign categories to their events
 
-## 7. Production README (0.5 Day)
+## 6. Production README (0.5 Day)
 Day 7-10 - 10/02/20
 
 
