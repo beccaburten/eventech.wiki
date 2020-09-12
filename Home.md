@@ -1,4 +1,6 @@
 Welcome to the evenbriter wiki!
 
-+ [Design Docs](design-docs)
++ [Design Doc](design-doc)
++ [Schema](schema)
+
 
