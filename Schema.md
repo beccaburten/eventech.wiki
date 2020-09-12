@@ -18,6 +18,7 @@
 |-------------------|----------|------------------------|-------|
 | id                | integer  | not null, primary key  | Y     |
 | title             | string   | not null, unique: true | Y     |
+| category          | string   | not null               | Y     |
 | location          | string   | not null               | N     |
 | date              | datetime | not null               | N     |
 | starttime         | datetime | not null               | N     |
@@ -27,3 +28,17 @@
 | organizer_id      | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 | attendee_id       | string   | not null               | Y     |
+
+### Registrations
+| column name | datatype | constraints           | index |
+|-------------|----------|-----------------------|-------|
+| id          | integer  | not null, primary key | Y     |
+| user_id     | integer  | not null              | Y     |
+| event_id    | integer  | not null              | Y     |
+
+### Bookmarks
+| column name | datatype | constraints           | index |
+|-------------|----------|-----------------------|-------|
+| id          | integer  | not null, primary key | Y     |
+| user_id     | integer  | not null              | Y     |
+| event_id    | integer  | not null              | Y     |
