@@ -18,14 +18,16 @@
 |-------------------|----------|------------------------|-------|
 | id                | integer  | not null, primary key  | Y     |
 | title             | string   | not null, unique: true | Y     |
-| category_id       | integer  | not null               | Y     |
 | location          | string   | not null               | N     |
 | date              | datetime | not null               | N     |
 | starttime         | datetime | not null               | N     |
 | endtime           | datetime | not null               | N     |
+| event_type        | integer  | not null               | Y     |
 | promo_pic         | string   | optional               | N     |
 | organization      | string   | optional               | N     |
+| link.             | string   | optional               | N     |
 | organizer_id      | integer  | not null               | Y     |
+| category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 | attendee_id       | string   | not null               | Y     |
 
