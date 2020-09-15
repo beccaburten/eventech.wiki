@@ -22,10 +22,9 @@
 | date              | datetime | not null               | N     |
 | starttime         | datetime | not null               | N     |
 | endtime           | datetime | not null               | N     |
-| event_type        | integer  | not null               | Y     |
 | promo_pic         | string   | optional               | N     |
 | organization      | string   | optional               | N     |
-| link.             | string   | optional               | N     |
+| link              | string   | optional               | N     |
 | organizer_id      | integer  | not null               | Y     |
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
