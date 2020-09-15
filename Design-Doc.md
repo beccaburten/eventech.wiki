@@ -29,6 +29,10 @@ Days 10-11 - 10/01/2020
 Day 12 - 10/02/2020
 
 
+## Bonus: Dark Mode (TBD)
+* Alternative CSS styling, akin to Facebook dark mode
+* Users can toggle from light mode to dark mode 
+
 ## Bonus: Google Maps API Integration (TBD)
 * Users can filter events by Location 
 * Users can see event locations on map
