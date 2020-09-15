@@ -1,4 +1,4 @@
-Evenbriter, an Eventbrite clone, is an event management and ticketing application that allows users to browse, create, bookmark, register for, and promote local events.
+Evenbriter, an Eventbrite clone, is an event management and ticketing application that allows users to browse, create, bookmark, register for, and promote online webinars and events in the Tech industry.
 
 
 ## 1. Hosting on Heroku
