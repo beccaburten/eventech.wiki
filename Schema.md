@@ -13,6 +13,8 @@
 | github          | string    | optional                   | N     |
 | location        | string    | optional                   | N     |
 
+Users can have many events organized, and have many events attending through registrations.  
+
 ### Events
 | column name       | datatype | constraints            | index |
 |-------------------|----------|------------------------|-------|
@@ -29,6 +31,8 @@
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 | attendee_id       | string   | not null               | Y     |
+
+Events may have one organizer (user), and have many attendees (users). They will have one registration type (i.e. RSVP-only, Free) and one category (FinTech, Diversity In Tech, Networking).
 
 ### Registrations
 | column name | datatype | constraints           | index |
