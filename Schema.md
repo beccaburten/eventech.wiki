@@ -20,7 +20,7 @@ Users can have many events organized, and have many events attending through reg
 |-------------------|----------|------------------------|-------|
 | id                | integer  | not null, primary key  | Y     |
 | title             | string   | not null, unique: true | Y     |
-| location          | string   | not null               | N     |
+| description       | string   | not null               | N     |
 | date              | datetime | not null               | N     |
 | starttime         | datetime | not null               | N     |
 | endtime           | datetime | not null               | N     |
@@ -28,7 +28,7 @@ Users can have many events organized, and have many events attending through reg
 | organization      | string   | optional               | N     |
 | link              | string   | optional               | N     |
 | organizer_id      | integer  | not null               | Y     |
-| category_id       | integer  | not null               | Y     |
+| category          | string   | not null               | Y     |
 | registration_type | string   | not null               | N     |
 | attendee_id       | string   | not null               | Y     |
 
