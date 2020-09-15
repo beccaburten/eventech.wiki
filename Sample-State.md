@@ -48,7 +48,7 @@
       },
        2: {
         id: 2,
-        title: "Virtual Career Fair",
+        title: "VIRTUAL CAREER FAIR",
         description: "connect job seekers with companies seeking to hire diverse tech talent",
         date: 2020-09-04,
         starttime: 09:00:00,
