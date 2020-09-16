@@ -59,4 +59,5 @@ Users may have many events bookmarked, and events may have many users who have b
 | id          | integer  | not null, primary key | Y     |
 | category    | string   | not null              | Y     |
 | event_id    | integer  | not null              | Y     |
+
 _Unsure if I need this as a table if the goal is to filter on my page?_
