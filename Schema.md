@@ -32,7 +32,7 @@ Users can have many events organized, and have many events attending through reg
 | registration_type | string   | not null               | N     |
 | attendee_id       | string   | not null               | Y     |
 
-Events may have one organizer (user), and have many attendees (users). They will have one registration type (i.e. RSVP-only, Free) and one category (FinTech, Diversity In Tech, Networking).
+Events may have one organizer (user), and many attendees (users). 
 
 ### Registrations
 | column name | datatype | constraints           | index |
@@ -41,9 +41,22 @@ Events may have one organizer (user), and have many attendees (users). They will
 | user_id     | integer  | not null              | Y     |
 | event_id    | integer  | not null              | Y     |
 
+Users may have many events registered, and events may have many users registered.
+
+### Bookmarks
+| column name | datatype | constraints           | index |
+|-------------|----------|-----------------------|-------|
+| id          | integer  | not null, primary key | Y     |
+| user_id     | integer  | not null              | Y     |
+| event_id    | integer  | not null              | Y     |
+
+Users may have many events bookmarked, and events may have many users who have bookmarked.
+
+
 ### Categories
 | column name | datatype | constraints           | index |
 |-------------|----------|-----------------------|-------|
 | id          | integer  | not null, primary key | Y     |
 | category    | string   | not null              | Y     |
 | event_id    | integer  | not null              | Y     |
+_Unsure if I need this as a table if the goal is to filter on my page?_
