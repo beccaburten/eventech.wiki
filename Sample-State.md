@@ -106,7 +106,6 @@
         userId: 3,
         eventId: 1
       }
-    },
     bookmarks: {
       1: {
         id: 1,
