@@ -17,8 +17,8 @@ Days 4-7 - 9/27/2020
 
 ## 4. Event Registration 
 Days 8-9 - 9/29/2020
-* Users can save other's events, and see their bookmarked index
-* Users can RSVP / purchase tickets for events, and see their upcoming RSVPs
+* Users can bookmark events, and see their bookmarked index
+* Users can register for events, and see their RSVP index
 
 ## 5. Event Filtering
 Days 10-11 - 10/01/2020
@@ -34,9 +34,7 @@ Day 12 - 10/02/2020
 * Users can toggle from light mode to dark mode 
 
 ## Bonus: Google Maps API Integration (TBD)
-* Users can filter events by Location 
-* Users can see event locations on map
-
+* Users can filter events by Timezone on a map
 
 
 
