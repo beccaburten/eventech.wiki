@@ -105,7 +105,7 @@
         id: 6,
         userId: 3,
         eventId: 1
-      }
+      },
     },
     bookmarks: {
       1: {
@@ -117,7 +117,7 @@
         id: 2,
         userId: 3,
         eventId: 2
-     }
+     },
    },
   ui: {
     loading: boolean,
