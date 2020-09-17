@@ -2,26 +2,24 @@ Our components are organized as follows:
 - `Root`
   - `App`
     - `NavBar`
-    - (main component goes here)
+    - _`Main Component`_
     - `Footer`
 
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`:
 - `/`
-  - Homepage, Events Index
-- `/signin`
+  - Splash with Events Index
+- `/signin` **AUTH**
   - LogInForm
-- `/signin/signup` (? can I integrate Facebook/Gmail button signup feature ?)
+- `/signup` **AUTH**
   - SignUpForm
-- `/account-settings`
-  - UserProfile
-- `/u/:user_id`
-  - Registrations
-- `/u/:user_id/bookmarks/`
-  - BookmarkedEvents
+- `/u/:user_id` **PROTECTED**
+  - UserProfile, displays Registrations 
+- `/u/:user_id/bookmarks` **PROTECTED**
+  - BookmarkedEvents 
 - `/events/:eventId`
   - EventShow
-- `/events/:eventId/edit`
+- `/events/:eventId/edit` **PROTECTED**
   - EditEventForm
-- `/events/create/`
+- `/events/create/` **PROTECTED**
   - CreateEventForm
 
