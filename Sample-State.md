@@ -75,53 +75,9 @@
         attendee_ids: [1]
       },
     },
-    registrations: {
-      1: {
-        id: 1,
-        userId: 1,
-        eventId: 1
-      },
-      2: {
-        id: 2,
-        userId: 1,
-        eventId: 2
-      },
-      3: {
-        id: 3,
-        userId: 1,
-        eventId: 3
-      }
-      4: {
-        id: 4,
-        userId: 2,
-        eventId: 1
-      }
-      5: {
-        id: 5,
-        userId: 2,
-        eventId: 2
-      }
-      6: {
-        id: 6,
-        userId: 3,
-        eventId: 1
-      },
-    },
-    bookmarks: {
-      1: {
-        id: 1,
-        userId: 2,
-        eventId: 3
-      },
-      2: {
-        id: 2,
-        userId: 3,
-        eventId: 2
-     },
-   },
   ui: {
     loading: boolean,
-    modals: 'loginModal',
+    modals: 'eventRegistration',
     dark-mode: boolean
   },
   errors: {
