@@ -19,6 +19,7 @@ Days 4-7 - 9/27/2020
 Days 8-9 - 9/29/2020
 * Users can bookmark events, and see their bookmarked index
 * Users can register for events, and see their RSVP index
+* Registration modal on the Event page
 
 ## 5. Event Filtering
 Days 10-11 - 10/01/2020
