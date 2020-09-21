@@ -7,7 +7,7 @@
 
 ### **`users`**
 - `POST /api/users` - sign up user
-- `GET /api/users/:id` - return user profile
+- `GET /api/users/:id` - show user profile
 - `PATCH api/users/:id` - update user's account
 - `DELETE api/users/:id` - delete user's account
 
