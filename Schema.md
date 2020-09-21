@@ -8,7 +8,6 @@
 | password_digest | string    | not null                   | N     |
 | session_token   | string    | not null, uniqueness: true | Y     |
 | profile_pic     | string    | optional                   | N     |
-| updated_at      | timestamp | not null                   | N     |
 | job_title       | string    | optional                   | N     |
 | company_id      | integer   | optional                   | N     |
 | github          | string    | optional                   | N     |
