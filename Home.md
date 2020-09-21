@@ -1,6 +1,6 @@
 Welcome to the **eventech** wiki!
 
-+ [Design Doc](design-doc)
++ [Site Features](site-features)
 + [Schema](schema)
 + [Sample State](sample-state)
 + [Backend Routes](backend-routes)
