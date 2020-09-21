@@ -8,9 +8,9 @@ Our components are organized as follows:
 The following routes, defined in `App`, will render components between `NavBar` and `Footer`:
 - `/`
   - Splash with Events Index
-- `/signin` **AUTH**
+- `/signin/login` **AUTH**
   - LogInForm
-- `/signup` **AUTH**
+- `/signin/signup` **AUTH**
   - SignUpForm
 - `/u/:user_id` **PROTECTED**
   - UserProfile, displays Registrations 
