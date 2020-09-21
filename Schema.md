@@ -2,16 +2,16 @@
 | column name     | datatype  | constraints                | index |
 |-----------------|-----------|----------------------------|-------|
 | id              | integer   | not null, primary key      | Y     |
+| e-mail          | string    | not null, uniqueness: true | Y     |
 | fname           | string    | not null                   | N     |
 | lname           | string    | not null                   | N     |
-| e-mail          | string    | not null, uniqueness: true | Y     |
 | password_digest | string    | not null                   | N     |
 | session_token   | string    | not null, uniqueness: true | Y     |
 | profile_pic     | string    | optional                   | N     |
 | updated_at      | timestamp | not null                   | N     |
-| company         | string    | optional                   | N     |
+| job_title       | string    | optional                   | N     |
+| company_id      | integer   | optional                   | N     |
 | github          | string    | optional                   | N     |
-| location        | string    | optional                   | N     |
 
 Users can have many events organized, and have many events attending through registrations.  
 
@@ -33,6 +33,13 @@ Users can have many events organized, and have many events attending through reg
 | attendee_id       | string   | not null               | Y     |
 
 Events may have one organizer (user), and many attendees (users). 
+
+### Companies
+| column name | datatype | constraints           | index |
+|-------------|----------|-----------------------|-------|
+| id          | integer  | not null, primary key | Y     |
+| company     | string   | not null              | Y     |
+| website     | string   | not null              | N     |
 
 ### Registrations
 | column name | datatype | constraints           | index |
