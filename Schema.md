@@ -29,16 +29,23 @@ Users can have many events organized, and have many events attending through reg
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 
-Events may have one organizer (user), and many attendees (users). 
+### Registration
+| column name       | datatype | constraints            | index |
+|-------------------|----------|------------------------|-------|
+| id                | integer  | not null, primary key  | Y     |
+| event_id          | integer  | not null, primary key  | Y     |
+| user_id           | integer  | not null, primary key  | Y     |
 
-### Userables
-| column name   | datatype | constraints           | index |
-|---------------|----------|-----------------------|-------|
-| event_id      | integer  | not null              | Y     |
-| userable_id   | integer  | not null              | Y     |
-| userable_type | string   | not null              | N     |
+Users can be registered for many events, and events can have many attendees.
 
-Polymorphic association: users can be either event organizers or attendees.
+### OrganizedEvent
+| column name       | datatype | constraints            | index |
+|-------------------|----------|------------------------|-------|
+| id                | integer  | not null, primary key  | Y     |
+| event_id          | integer  | not null, primary key  | Y     |
+| user_id           | integer  | not null, primary key  | Y     |
+
+Users can be organize many events, an event can be organized by one user.
 
 ### Categories
 | column name | datatype | constraints           | index |
