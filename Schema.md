@@ -34,8 +34,8 @@ Events may have one organizer (user), and many attendees (users).
 ### Userable
 | column name   | datatype | constraints           | index |
 |---------------|----------|-----------------------|-------|
-| user_id       | integer  | not null              | Y     |
 | event_id      | integer  | not null              | Y     |
+| userable_id   | integer  | not null              | Y     |
 | userable_type | string   | not null              | N     |
 
 Polymorphic association: users can be either event organizers or attendees.
