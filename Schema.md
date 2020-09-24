@@ -26,10 +26,8 @@ Users can have many events organized, and have many events attending through reg
 | promo_pic         | string   | optional               | N     |
 | organization      | string   | optional               | N     |
 | link              | string   | optional               | N     |
-| organizer_id      | integer  | not null               | Y     |
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
-| attendee_id       | string   | not null               | Y     |
 
 Events may have one organizer (user), and many attendees (users). 
 
