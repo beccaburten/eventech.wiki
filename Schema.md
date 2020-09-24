@@ -31,7 +31,7 @@ Users can have many events organized, and have many events attending through reg
 
 Events may have one organizer (user), and many attendees (users). 
 
-### Userable
+### Userables
 | column name   | datatype | constraints           | index |
 |---------------|----------|-----------------------|-------|
 | event_id      | integer  | not null              | Y     |
