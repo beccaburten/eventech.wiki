@@ -53,14 +53,6 @@ Polymorphic association: users can be either event organizers or attendees.
 | company     | string   | not null              | Y     |
 | website     | string   | not null              | N     |
 
-### Registrations
-| column name | datatype | constraints           | index |
-|-------------|----------|-----------------------|-------|
-| id          | integer  | not null, primary key | Y     |
-| user_id     | integer  | not null              | Y     |
-| event_id    | integer  | not null              | Y     |
-
-Users may have many events registered, and events may have many users registered.
 
 ### Bookmarks
 | column name | datatype | constraints           | index |
