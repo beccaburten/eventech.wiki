@@ -8,8 +8,9 @@
 ### **`users`**
 - `POST /api/users` - sign up user
 - `GET /api/users/:id` - show user profile
-- `PATCH api/users/:id` - update user's account
-- `DELETE api/users/:id` - delete user's account
+- `PATCH /api/users/:id` - update user's account
+- `DELETE /api/users/:id` - delete user's account
+- `GET /api/authenticate` - authenticate user e-mail prior to redirecting to login v. signup page
 
 ### **`events`**
 - `GET /api/events` - return all events, with front-end options to filter
