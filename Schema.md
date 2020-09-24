@@ -27,11 +27,17 @@ Users can have many events organized, and have many events attending through reg
 | organization      | string   | optional               | N     |
 | link              | string   | optional               | N     |
 | organizer_id      | integer  | not null               | Y     |
-| category          | string   | not null               | Y     |
+| category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 | attendee_id       | string   | not null               | Y     |
 
 Events may have one organizer (user), and many attendees (users). 
+
+### Categories
+| column name | datatype | constraints           | index |
+|-------------|----------|-----------------------|-------|
+| id          | integer  | not null, primary key | Y     |
+| category    | string   | not null              | Y     |
 
 ### Companies
 | column name | datatype | constraints           | index |
@@ -57,13 +63,3 @@ Users may have many events registered, and events may have many users registered
 | event_id    | integer  | not null              | Y     |
 
 Users may have many events bookmarked, and events may have many users who have bookmarked.
-
-
-### Categories
-| column name | datatype | constraints           | index |
-|-------------|----------|-----------------------|-------|
-| id          | integer  | not null, primary key | Y     |
-| category    | string   | not null              | Y     |
-| event_id    | integer  | not null              | Y     |
-
-_Unsure if I need this as a table if the goal is to filter on my page?_
