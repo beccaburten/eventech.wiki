@@ -25,7 +25,7 @@ Users can have many events organized, and have many events attending through reg
 | endtime           | datetime | not null               | N     |
 | promo_pic         | string   | optional               | N     |
 | company_id        | id       | optional               | N     | 
-| link              | string   | optional               | N     |
+| url               | string   | optional               | N     |
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 
