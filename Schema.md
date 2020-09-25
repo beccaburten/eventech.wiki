@@ -29,7 +29,7 @@ Users can have many events organized, and have many events attending through reg
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 
-### Registration
+### Registrations
 | column name       | datatype | constraints            | index |
 |-------------------|----------|------------------------|-------|
 | id                | integer  | not null, primary key  | Y     |
