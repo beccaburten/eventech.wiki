@@ -38,7 +38,7 @@ Users can have many events organized, and have many events attending through reg
 
 Users can be registered for many events, and events can have many attendees.
 
-### OrganizedEvent
+### Organizations
 | column name       | datatype | constraints            | index |
 |-------------------|----------|------------------------|-------|
 | id                | integer  | not null, primary key  | Y     |
