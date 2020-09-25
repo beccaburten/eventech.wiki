@@ -81,9 +81,8 @@
     dark-mode: boolean
   },
   errors: {
-    signup: ["Please enter a valid email", "Password must be a minimum of 6 characters"],
-    login: ["Incorrect username or password"],
-    event_form: ["Title cannot be blank"]
+    session: ["Incorrect username or password"], ["Please enter a valid email", "Password must be a minimum of 6 characters"],
+    event: ["Title cannot be blank"]
   },
   session: { currentUserId: 1 }
 }
