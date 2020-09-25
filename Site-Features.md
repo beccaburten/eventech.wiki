@@ -10,16 +10,16 @@ Days 2-3 - 9/23/2020
 * Users can use a demo login to try the site
 * Users can't access certain features before logging in or signing up
 
-## 3. Event Creation
+## 3. Event Registration 
 Days 4-7 - 9/27/2020
+* Users can register for events, and see their RSVP index
+* Users can bookmark events, and see their bookmarked index
+* Registration modal on the Event page
+
+## 4. Event Creation 
+Days 8-9 - 9/29/2020
 * Users can create/edit/delete their own events
 * Users can view other's events
-
-## 4. Event Registration 
-Days 8-9 - 9/29/2020
-* Users can bookmark events, and see their bookmarked index
-* Users can register for events, and see their RSVP index
-* Registration modal on the Event page
 
 ## 5. Event Filtering
 Days 10-11 - 10/01/2020
