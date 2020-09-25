@@ -20,6 +20,7 @@ Users can have many events organized, and have many events attending through reg
 | id                | integer  | not null, primary key  | Y     |
 | title             | string   | not null, unique: true | Y     |
 | description       | string   | not null               | N     |
+| organizer_id      | id       | not null               | N     | 
 | date              | datetime | not null               | N     |
 | starttime         | datetime | not null               | N     |
 | endtime           | datetime | not null               | N     |
@@ -29,6 +30,8 @@ Users can have many events organized, and have many events attending through reg
 | category_id       | integer  | not null               | Y     |
 | registration_type | string   | not null               | N     |
 
+Users can be organize many events, an event can be organized by one user.
+
 ### Registrations
 | column name       | datatype | constraints            | index |
 |-------------------|----------|------------------------|-------|
@@ -37,15 +40,6 @@ Users can have many events organized, and have many events attending through reg
 | user_id           | integer  | not null, primary key  | Y     |
 
 Users can be registered for many events, and events can have many attendees.
-
-### Organizations
-| column name       | datatype | constraints            | index |
-|-------------------|----------|------------------------|-------|
-| id                | integer  | not null, primary key  | Y     |
-| event_id          | integer  | not null, primary key  | Y     |
-| user_id           | integer  | not null, primary key  | Y     |
-
-Users can be organize many events, an event can be organized by one user.
 
 ### Categories
 | column name | datatype | constraints           | index |
