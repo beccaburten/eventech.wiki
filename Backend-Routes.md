@@ -22,7 +22,7 @@
 ### **`registrations`**
 - `GET api/registrations` - return all registered events for logged in user
 - `POST /api/events/:event_id/registrations` - create registration, linking user to event
-- `DELETE /api/events/:event_id/registrations` - delete registration, removing association between user and event
+- `DELETE /api/registrations/:id` - delete registration, removing association between user and event
 
 ### **`bookmarks`**
 - `GET api/bookmarks` - return all bookmarked events for logged in user
