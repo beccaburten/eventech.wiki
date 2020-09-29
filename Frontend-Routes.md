@@ -17,7 +17,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
 - `/u/:user_id/bookmarks` **PROTECTED**
   - BookmarkedEvents 
 - `/events/:eventId`
-  - EventShow and Registration Modal
+  - EventShow
+  - Registration Modal **PROTECTED**
 - `/events/:eventId/edit` **PROTECTED**
   - EditEventForm
 - `/events/create/` **PROTECTED**
