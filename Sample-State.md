@@ -44,7 +44,6 @@
         organizer_id: 2,
         category: Activism,
         registration_type: "Free",
-        attendee_ids: [1, 2, 3]
       },
        2: {
         id: 2,
@@ -58,7 +57,6 @@
         organizer_id: 1,
         category: Networking,
         registration_type: "Free",
-        attendee_ids: [1, 2]
       },
       3: {
         id: 3,
@@ -72,7 +70,6 @@
         organizer_id: 1,
         category: Workshops,
         registration_type: "RSVP-only",
-        attendee_ids: [1]
       },
     },
   ui: {
