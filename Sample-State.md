@@ -9,7 +9,7 @@
         lname: "Bu",
         organizedEvents: [2, 3],
         attendingEvents: [1, 2, 3],
-        bookmarkedEvents: []
+        likedEvents: []
       },
       2: {
         id: 2,
@@ -18,7 +18,7 @@
         lname: "Yul",
         organizedEvents: [1],
         attendingEvents: [1, 2],
-        bookmarkedEvents: [3]
+        likedEvents: [3]
       },
       3: {
         id: 3,
@@ -27,7 +27,7 @@
         lname: "Barrios",
         organizedEvents: [],
         attendingEvents: [1],
-        bookmarkedEvents: [2]
+        likedEvents: [2]
       },
 
     },
