@@ -56,7 +56,7 @@ Users can be registered for many events, and events can have many attendees.
 | website     | string   | not null              | N     |
 
 
-### Bookmarks
+### Likes
 | column name | datatype | constraints           | index |
 |-------------|----------|-----------------------|-------|
 | id          | integer  | not null, primary key | Y     |
