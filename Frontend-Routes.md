@@ -14,8 +14,8 @@ The following routes, defined in `App`, will render components between `NavBar` 
   - SignUpForm
 - `/u/:user_id` **PROTECTED**
   - UserProfile, displays Registrations 
-- `/u/:user_id/bookmarks` **PROTECTED**
-  - BookmarkedEvents 
+- `/u/:user_id/likes` **PROTECTED**
+  - LikedEvents 
 - `/events/:eventId`
   - EventShow
   - Registration Modal **PROTECTED**
